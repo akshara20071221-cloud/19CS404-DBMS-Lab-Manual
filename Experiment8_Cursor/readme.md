@@ -1,4 +1,6 @@
 # Experiment 8: PL/SQL Cursor Programs
+# name : akshara K
+# reg.no: 212225040016
 
 ## AIM
 To write and execute PL/SQL programs using cursors and exception handling to manage runtime errors effectively and display appropriate messages.
